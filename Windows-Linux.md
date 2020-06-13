@@ -6,7 +6,7 @@ Here is how to run McDeob:
 - Download the jar from [**Releases**](https://github.com/ShaneBeeStudios/McDeob/releases) and place it wherever you want to run it. I suggest creating a new folder for the app, as it will create some new files.
 - Run the app.
 - Choose your options like server/client, Minecraft version and whether or not to decompile after remapping.
-Click start. All files will be put into your user's home directory in a new directory called "McDeob"
+Click start. All files will be put into a new directory "deobf-work" in the same location where the app is run from.
 - Enjoy!
 
 ### Console
