@@ -1,4 +1,4 @@
-How to install and run on Windows and Linux
+How to install and run on **Windows** and **Linux**
 
 Here is how to run McDeob:
 
@@ -16,6 +16,11 @@ You can also run the jar file from console, with a few console arguments, if you
 - Version = The Minecraft version you wish to de-obfuscate (ex: 1.15.2)
 - Type = Which file you wish to de-obfuscate ('client' or 'server')
 - Decompile = Add this if you wish to decompile to newly de-obfuscated Minecraft file.
+
+#### Example:
+```
+java -jar McDeob.jar -version 1.15.2 -type server -decompile
+```
 
 ### Output Files
 When the app is done running, if you have chosen to decompile, it will output a jar file. Simply unzip that and you will find all the decompiled java files.
