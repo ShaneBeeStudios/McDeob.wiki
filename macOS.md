@@ -1,1 +1,16 @@
-macOS
+How to install and run on **macOS**
+
+Here is how to run McDeob:
+
+### App
+- Download the McDeob-macOS.dmg file from [**Releases**](https://github.com/ShaneBeeStudios/McDeob/releases) and place it wherever you want to run it, such as your applications folder or desktop.
+- Run the app.
+- Choose your options like server/client, Minecraft version and whether or not to decompile after remapping.
+Click start. All files will be put into your user's home directory in a new directory called "McDeob"
+- Enjoy!
+
+### Console
+If you wish to run the jar file, please see the instructions on the [**Windows/Linux**](https://github.com/ShaneBeeStudios/McDeob/wiki/Windows-Linux) page.
+
+### Output Files
+When the app is done running, if you have chosen to decompile, it will output a jar file. Simply unzip that and you will find all the decompiled java files.
