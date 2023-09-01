@@ -13,4 +13,7 @@ Click start. All files will be put into your user's home directory in a new dire
 If you wish to run the jar file, please see the instructions on the [**Windows/Linux**](https://github.com/ShaneBeeStudios/McDeob/wiki/Windows-Linux) page.
 
 ### Output Files
-When the app is done running, if you have chosen to decompile, it will output a jar file. Simply unzip that and you will find all the decompiled java files.
+When the app is done running, if you have chosen to decompile, it will output a zip file.    
+You will find this in your main user folder, in a folder named McDeob.   
+ex:
+`/MyName/McDeob/final-decompile/
