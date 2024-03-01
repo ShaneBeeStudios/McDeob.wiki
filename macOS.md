@@ -16,4 +16,7 @@ If you wish to run the jar file, please see the instructions on the [**Windows/L
 When the app is done running, if you have chosen to decompile, it will output a zip file.    
 You will find this in your main user folder, in a folder named McDeob.   
 ex:
-`/MyName/McDeob/final-decompile/
+`/MyName/McDeob/final-decompile/`    
+
+If you are using the built in "Archive Utility" program to unzip, it will most likely fail.    
+I personally use [**The Unarchiver**](https://theunarchiver.com) instead of Archive Utility and it works great.
