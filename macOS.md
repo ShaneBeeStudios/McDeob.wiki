@@ -25,3 +25,6 @@ Exhibit A:
 
 I personally use [**The Unarchiver**](https://theunarchiver.com) instead of Archive Utility and it works great.
 
+<img width="578" alt="Screenshot 2024-09-30 at 1 57 45 PM" src="https://github.com/user-attachments/assets/31d0d755-6612-41ec-87e3-d034ebaf5335">      
+
+YAY!!!
