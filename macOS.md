@@ -18,6 +18,7 @@ You will find this in your main user folder, in a folder named McDeob.
 ex:
 `/MyName/McDeob/final-decompile/`    
 
+### Unzipping:
 If you are using the built in "Archive Utility" program to unzip, it will most likely fail.    
 
 Exhibit A:       
