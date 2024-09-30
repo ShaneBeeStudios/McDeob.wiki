@@ -19,4 +19,9 @@ ex:
 `/MyName/McDeob/final-decompile/`    
 
 If you are using the built in "Archive Utility" program to unzip, it will most likely fail.    
+
+Exhibit A:       
+<img width="490" alt="Screenshot 2024-09-30 at 1 55 49 PM" src="https://github.com/user-attachments/assets/6fe6e1ed-58fc-4fc3-8a7e-030b296ab44f">
+
 I personally use [**The Unarchiver**](https://theunarchiver.com) instead of Archive Utility and it works great.
+
