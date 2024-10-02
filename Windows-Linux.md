@@ -23,8 +23,9 @@ You can also run the jar file from console, with a few console arguments, if you
 
 #### Example:
 ```
-java -jar McDeob.jar -version 1.15.2 -type server -decompile
+java -Xms3G -jar McDeob.jar -version 1.15.2 -type server -decompile
 ```
+(I recommend giving the app at least 3GB of RAM to run)
 
 ### Output Files
 When the app is done running, if you have chosen to decompile, it will output a zip file. Simply unzip that and you will find all the decompiled java files.
